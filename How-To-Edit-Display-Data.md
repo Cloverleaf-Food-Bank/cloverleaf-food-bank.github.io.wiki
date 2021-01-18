@@ -6,11 +6,15 @@ This document outlines a process a non-developer can use for updating data which
 
 ## Procedure
 
+### Finding the File(s) to Edit
+
 1. Click on the `<> Code` tab in the same toolbar as the `Wiki` tab you used to get to this document. This will display the contents of the website's root folder.
 
 2. Click on the folder called `_data` (note the underscore at the beginning). This will display the contents of the five files in which the website's editable data lives.
 
 3. Click on the file for the data you'd like to change.
+
+### Making the Actual Edit
 
 4. On the file's header bar on the right-hand side you'll see several options, one of which is a pencil icon. Click on this to open the file for editing. Some of the files have specific directions on how to properly edit the file, especially for adding brand new elements, while some do not yet have this documentation. 
 
@@ -25,5 +29,9 @@ This document outlines a process a non-developer can use for updating data which
 6. Beneath the text fields the radio button for "Commit directly to the `main` branch" should be selected.
 
 7. Click "Commit Changes".
+
+### Getting the Changes Deployed to the Public Internet
+
+Right now, the change that you've just made is sitting here in GitHub on the git repository `main` branch for the site. For the purposes of separating the concerns of deployment on the one hand and configuration/feature management on the other, the site is not deployed from the `main` branch but from a special `internet` branch. The final step in this process involves merging the `main` branch into the `internet` branch:
 
 8. The change has now been added to the site, but note that it may not be visible for a half-hour or so as web caches may retain old data for up to that length of time. If after that time you still do not see the change, you will need to manually clear your browser's cache so that the site is directly reloaded from Github Pages. The process for clearing the cache will vary depending on which browser you use, but a click on the browser's help menu or a quick Google search should bring up the right process.
