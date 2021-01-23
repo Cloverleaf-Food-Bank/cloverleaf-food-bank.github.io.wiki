@@ -29,3 +29,5 @@ This document outlines a process a non-developer can use for updating data which
 7. Click "Commit Changes".
 
 8. The change has now been added to the site, but note that it may not be visible for a half-hour or so as web caches may retain old data for up to that length of time. If after that time you still do not see the change, you will need to manually clear your browser's cache so that the site is directly reloaded from Github Pages. The process for clearing the cache will vary depending on which browser you use, but a click on the browser's help menu or a quick Google search should bring up the right process.
+
+9. After a change is made by either Karen or Jonathan, they should send an email to caeap1983@gmail.com to keep a record of website updates.
