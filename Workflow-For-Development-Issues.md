@@ -6,7 +6,7 @@ To outline the workflow for a development issue on the CAEAP website from initia
 
 ### Prep
 
-1. However the ask is made by a CAEAP stakeholder, where by phone, email, verbal, etc., the first step is is to create a **Github issue** using BDD user stories and scenarios where appropriate.
+1. However the ask is made by a CAEAP stakeholder, where by phone, email, verbal, etc., the first step is is to create a **Github issue** using BDD user stories and scenarios where appropriate. Creating an issue is important as the open issues list allow us to keep track of outstanding issues and the closed issues list allows us to track changes made to the website (outside of routine data updates).
 
 2. Merge `internet` into `main` to account for any recent updates made by the CAEAP Director.
 
