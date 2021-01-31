@@ -34,6 +34,6 @@ To outline the workflow for a development issue on the CAEAP website from initia
 
 11. Write an email to caeap1983@gmail.com and kjohnson@st-elizabeth.org describing the change
 
-12. Delete both the remote and local git branches
+12. Delete both the remote and local git branches for the issue
 
 13. Close the issue in Github
