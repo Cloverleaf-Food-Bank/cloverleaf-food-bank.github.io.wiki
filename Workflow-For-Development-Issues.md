@@ -1,6 +1,6 @@
 ## Purpose & Scope
 
-To outline the workflow for a development issue on the CAEAP from initial ask through development, deployment, and stakeholder notification. This doc is largely intended for developers of the CAEAP website.
+To outline the workflow for a development issue on the CAEAP website from initial ask through development, deployment, and stakeholder notification. This doc is largely intended for developers of the CAEAP website.
 
 ## Workflow Procedure
 
