@@ -26,7 +26,7 @@ To outline the workflow for a development issue on the CAEAP website from initia
 
 8. Go into Github, create and execute a pull request which merges `internet` into `main`
 
-9. Create and execute another pull request for merging `<branch>` into `main'
+9. Create and execute another pull request for merging your feature branch into `main'
 
 10. Create and execute another pull request which merges `main` into `internet`
 
