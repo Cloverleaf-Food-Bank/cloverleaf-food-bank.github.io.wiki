@@ -8,7 +8,7 @@ To outline the workflow for a development issue on the CAEAP from initial ask th
 
 1. However the ask is made by a CAEAP stakeholder, where by phone, email, verbal, etc., the first step is is to create a **Github issue** using BDD user stories and scenarios where appropriate.
 
-2. Merge "internet" into "main" to account for any recent updates made by the CAEAP Director.
+2. Merge `internet` into `main` to account for any recent updates made by the CAEAP Director.
 
 3. Create a new remote git branch from main in Github - there is no firm naming convention to link the issue to the MR, but it's a best practice to keep them related.
 
