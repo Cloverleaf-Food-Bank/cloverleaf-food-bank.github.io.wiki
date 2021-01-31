@@ -36,4 +36,4 @@ To outline the workflow for a development issue on the CAEAP from initial ask th
 
 12. Delete both the remote and local git branches
 
-13. Close the issue
+13. Close the issue in Github
